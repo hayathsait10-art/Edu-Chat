@@ -1,0 +1,1 @@
+ALTER TABLE public.archive_files ADD COLUMN is_important boolean NOT NULL DEFAULT false;
